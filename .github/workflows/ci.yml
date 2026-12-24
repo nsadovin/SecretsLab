@@ -23,4 +23,6 @@ jobs:
       - name: Run app
         env:
           ConnectionStrings__DefaultConnection: ${{ secrets.DB_CONNECTION }}
-        run: dotnet run --no-launch-profile
+        run: |
+          cd HelloApp
+          dotnet run --no-launch-profile
